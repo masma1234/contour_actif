@@ -1,0 +1,14 @@
+======================================================================
+MÉTADONNÉES DE LA SEGMENTATION
+======================================================================
+
+Temps d'exécution: 0.158s
+Nombre de points du contour brut: 257
+Nombre de points reparamétrés: 200
+Nombre de descripteurs de Fourier: 200
+Dimensions de l'image: (128, 128)
+Type d'initialisation: rectangle
+Méthode: Chan & Vese Level Set
+Optimisation bande étroite: Oui
+
+======================================================================
